@@ -1,0 +1,9 @@
+.header_font {
+    font-family: Montserrat;
+}
+
+.img-text_allign {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
